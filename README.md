@@ -58,4 +58,6 @@ Existe variación real entre países:
 - **¿Qué etapa mejorarías primero?** La activación inicial (D0 a D7), empezando por mercados críticos como Ecuador. Si un usuario no encuentra valor en sus primeros 7 días, es numéricamente imposible retenerlo a los 28; mejorar D7 amplía el volumen de usuarios que llegan a D14, D21 y D28.
 - **¿Qué aprendiste del comportamiento del usuario?** Es altamente transaccional (poco fidelizado): la caída de ~86% (D7) a ~2.2%–3.0% (D28) muestra que la mayoría usa la plataforma para una necesidad puntual y no la incorpora como hábito.
 
-> Nota: las consultas SQL de las partes 1 a 3 están en las lecciones de práctica de la plataforma y no se incluyen en esta carpeta todavía.
+
+## Consultas SQL
+Mis consultas están en [`consultas.sql`](consultas.sql).
